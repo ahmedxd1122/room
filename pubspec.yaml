@@ -1,0 +1,187 @@
+name: myapp
+description: Lamat Dating App Flutter project.
+publish_to: "none"
+
+version: 1.0.3+8
+
+environment:
+  sdk: ">=3.0.2 <4.0.0"
+
+dependencies:
+  agora_rtc_engine: null
+  animations: null
+  async: null
+  audio_session: null
+  audioplayers: null
+  cached_network_image: null
+  camera: null
+  camera_web: null
+  carousel_slider: null
+  chewie: null
+  cloud_firestore: null
+  cloud_functions: null
+  collection: null
+  crypto: null
+  custom_pop_up_menu: null
+  detectable_text_field: null
+  device_info_plus: 11.1.1
+  document_selfie_verification: null
+  easy_localization: null
+  emoji_picker_flutter: null
+  encrypt: null
+  expandable_text: null
+  file_picker: null
+  file_saver: null
+  firebase_app_check: null
+  firebase_auth: null
+  firebase_core: null
+  firebase_messaging: null
+  firebase_storage: null
+  flutter:
+    sdk: flutter
+  flutter_background_service: ^5.0.10
+  flutter_branch_sdk: null
+  flutter_cache_manager: null
+  flutter_cached_pdfview: null
+  flutter_dotenv: null
+  flutter_easyloading: null
+  flutter_emoji: null
+  flutter_image_compress: null
+  flutter_linkify: null
+  flutter_local_notifications: null
+  flutter_native_splash: null
+  flutter_paystack_plus: null
+  flutter_riverpod: null
+  flutter_secure_storage: null
+  flutter_sound: null
+  flutter_stripe: ^11.3.0
+  flutter_video_info: null
+  fluttertoast: null
+  font_awesome_flutter: null
+  fraction: null
+  geolocator: null
+  gif_view: null
+  giphy_get: null
+  google_fonts: null
+  google_generative_ai: ^0.4.6
+  google_mobile_ads: null
+  google_sign_in: null
+  google_translate: null
+  google_vision: ^2.0.0+4
+  hive_flutter: null
+  http: null
+  iconsax_flutter: ^1.0.0
+  image: null
+  image_editor: null
+  image_editor_plus: null
+  image_picker: null
+  in_app_purchase: null
+  intl: null
+  jiffy: null
+  link_preview_generator: null
+  local_auth: null
+  localstorage: null
+  location: null
+  logger: null
+  lottie: null
+  map_location_picker: ^1.3.3
+  marquee: null
+  media_info: null
+  ntp: null
+  oktoast: null
+  overlay_support: null
+  package_info_plus: null
+  page_transition: null
+  path: null
+  path_provider: null
+  percent_indicator: null
+  permission_handler: null
+  photo_view: null
+  pip_view: null
+  purchases_flutter: null
+  restart_app: null
+  rxdart: null
+  scoped_model: null
+  share_plus: null
+  shared_preferences: null
+  smooth_page_indicator: null
+  sms_autofill: null
+  stacked: null
+  swipe_cards: null
+  the_apple_sign_in: null
+  unicons: ^3.0.0
+  universal_html: null
+  url_launcher: null
+  uuid: null
+  video_compress: null
+  video_editor_2: ^3.1.1
+  video_player: null
+  visibility_detector: null
+  vph_web_date_picker: null
+  wakelock_plus: null
+
+dependency_overrides:
+  camera_android_camerax: 0.6.10+1
+  dio: ^5.7.0
+  get_thumbnail_video: ^0.7.3
+  http_client_helper: ^3.0.0
+  fading_edge_scrollview: ^4.1.1
+  flutter_paypal:
+    path: "flutter_paypal-0.2.0"
+  http: ^1.2.2
+  mime: ^2.0.0
+  web: ^1.0.0
+  flutter_inappwebview: ^6.1.5
+  permission_handler_html:
+    git:
+      url: https://github.com/hpoul/flutter-permission-handler.git
+      path: permission_handler_html
+      ref: permissiondescriptor
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/logos/
+    - assets/json/
+    - assets/json/lottie/
+    - assets/
+    - assets/icons/
+    - assets/translations/
+    - assets/ml_models/
+
+  fonts:
+    - family: SFDisplay
+      fonts:
+        - asset: assets/fonts/SFUIDisplayRegular.otf
+        - asset: assets/fonts/SFUIDisplayMedium.otf
+          weight: 500 # Medium weight is usually 500
+        - asset: assets/fonts/SFUIDisplayBold.otf
+          weight: 700 # Bold weight is usually 700
+        - asset: assets/fonts/SFUIDisplaySemibold.otf
+          weight: 600 # Semibold weight can be between 500 and 600, use 600 here
+        - asset: assets/fonts/SFUIDisplayHeavy.otf
+          weight: 800 # Heavy weight is usually 800
+        - asset: assets/fonts/SFUIDisplayLight.otf
+          weight: 300 # Light weight is usually 300
+flutter_intl:
+  enabled: true
+
+flutter_native_splash:
+  android: true
+  ios: true
+  web: true
+
+  background_image: "assets/logos/backgroud.png"
+  image: "assets/logos/symbol-wh.png"
+
+  android_12:
+    color: "#01E2B2"
+    image: assets/logos/symbol-wh.png
+    image_dark: assets/logos/symbol-wh.png
